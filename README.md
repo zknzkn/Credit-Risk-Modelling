@@ -153,13 +153,13 @@ Fill these in after running the notebooks. Report test-set numbers.
 
 | Metric | Champion (scorecard) | Challenger (LightGBM) |
 |---|---|---|
-| AUC (test) | _x.xxx_ | _x.xxx_ |
-| Gini (test) | _xx.x%_ | _xx.x%_ |
-| KS (test) | _xx.x%_ | _xx.x%_ |
-| Brier score | _x.xxxx_ | _x.xxxx_ |
-| Mean predicted PD vs observed | _x.xx% vs x.xx%_ | _x.xx% vs x.xx%_ |
-| Bad rate at 80% approval | _x.xx%_ | _x.xx%_ |
-| Defaults avoided per 10,000 applicants (95% range) | | _xx (xx to xx)_ |
+| AUC (test) | _0.747_ | _0.770_ |
+| Gini (test) | _49.4%_ | _54.0%_ |
+| KS (test) | _36.7%_ | _40.3%_ |
+| Brier score | _0.0686_ | _0.0670_ |
+| Mean predicted PD vs observed | _8.05% vs 8.07%_ | _8.04% vs 8.07%_ |
+| Bad rate at 80% approval | _5.03%_ | _4.71%_ |
+| Defaults avoided per 10,000 applicants (95% range) | | _25 (18 to 33)_ |
 
 Charts to add under `reports/figures/`: calibration curve, approval rate vs bad rate, profit curve, score distribution, and the ECL scenario range.
 
